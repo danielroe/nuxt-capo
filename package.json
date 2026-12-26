@@ -71,9 +71,9 @@
     "expect-type": "1.4.0",
     "get-port-please": "3.2.0",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "nuxt": "3.21.11",
-    "playwright": "1.66.0",
+    "playwright": "1.66.1",
     "typescript": "6.0.3",
     "vite": "8.4.2",
     "vitest": "5.1.2",
@@ -88,7 +88,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.31.0",
       "onFail": "download"
     }
   }
